@@ -8,6 +8,16 @@ I enjoy learning by building practical projects, exploring how systems work, stu
 
 ---
 
+## 💻 Most Used Languages
+
+<p align="center">
+  <a href="https://github.com/anuraghazra/github-readme-stats">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fckmott&layout=donut&theme=tokyonight&langs_count=8&hide_border=true" />
+  </a>
+</p>
+
+---
+
 ## 💻 Programming Languages
 
 <p align="left">
@@ -79,12 +89,15 @@ I have practical experience using Linux systems and working with the command lin
 ## 🚀 Featured Projects
 
 ### 🔎 [Port Scanner](https://github.com/fckmott/portscan-by-fckmott)
+
 Multithreaded Python tool for identifying open ports and collecting service banners during reconnaissance activities.
 
 ### 🌐 [HTTP Authentication Tester](https://github.com/fckmott/brute_force_http)
+
 Educational HTTP POST brute-force tool developed for private lab environments, supporting custom login parameters, wordlists and automatic response analysis.
 
 ### 🐙 [OCTOPUSHASH](https://github.com/fckmott/OCTOPUSHASH)
+
 CLI hash generator supporting:
 - MD5
 - SHA-1
@@ -93,6 +106,7 @@ CLI hash generator supporting:
 - SHA-512
 
 ### 📄 [HTML Parser & Web Scraper](https://github.com/fckmott/bot_persing_html)
+
 Python tool for:
 - Extracting page titles
 - Collecting hyperlinks
